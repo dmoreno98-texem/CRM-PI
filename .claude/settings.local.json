@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(venv/Scripts/python.exe -c \"import openpyxl; print\\(openpyxl.__version__\\)\")",
+      "Bash(venv/Scripts/python.exe -m pip install openpyxl)",
+      "Bash(venv/Scripts/python.exe *)",
+      "Bash(curl -sf http://localhost:8501/_stcore/health)",
+      "Bash(curl -s http://localhost:8501/_stcore/health)",
+      "Bash(curl -sf http://localhost:8501/ -o /tmp/streamlit-page.html)",
+      "Bash(curl -sf -o /dev/null -w \"GET / -> HTTP %{http_code}\\\\n\" http://localhost:8501/)",
+      "Bash(netstat -ano)",
+      "Bash(C:/Users/dmoreno/project-alfred/venv/Scripts/python.exe -c \"import streamlit; print\\(streamlit.__version__\\)\")",
+      "Bash(venv/Scripts/streamlit.exe run *)",
+      "Bash(curl -s http://localhost:8502/)",
+      "Bash(curl -s http://localhost:8502/_stcore/health)",
+      "Bash(pkill -f \"streamlit.*8502\")",
+      "Bash(mkdir -p dashboard/views)",
+      "Bash(cp dashboard/pages/__init__.py dashboard/views/__init__.py)",
+      "Bash(cp dashboard/pages/architecture.py dashboard/views/architecture.py)",
+      "Bash(cp dashboard/pages/crm.py dashboard/views/crm.py)",
+      "Bash(cp dashboard/pages/demo_sequence.py dashboard/views/demo_sequence.py)",
+      "Bash(cp dashboard/pages/live_pipeline.py dashboard/views/live_pipeline.py)",
+      "Bash(rm -rf dashboard/pages dashboard/__pycache__ dashboard/views/__pycache__)",
+      "Bash(curl -s http://localhost:8503/_stcore/health)",
+      "Read(//tmp/**)",
+      "Bash(curl -s http://localhost:8503/)",
+      "Bash(curl -s http://localhost:8504/_stcore/health)",
+      "Bash(pkill -f streamlit)",
+      "Bash(sqlite3 C:/Users/dmoreno/project-alfred/data/contacts.db \".schema entities\")",
+      "Bash(python -c ' *)",
+      "Bash(python -c \"from dashboard.views import live_pipeline; print\\('ok'\\)\")",
+      "Bash(python -c \"from dashboard.views import crm; print\\('crm ok'\\); from dashboard.views import live_pipeline; print\\('live_pipeline ok'\\)\")",
+      "Bash(python -m py_compile dashboard/views/live_pipeline.py)",
+      "Bash(python -m py_compile dashboard/views/crm.py)",
+      "Bash(python *)"
+    ]
+  }
+}

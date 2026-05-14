@@ -1,0 +1,86 @@
+[
+  {
+    "id": "CIRIN_IRTA",
+    "entity_name": "INSTITUT DE RECERCA I TECNOLOGIA AGROALIMENTARIES",
+    "short_name": "IRTA",
+    "country": "Spain",
+    "pic_number": "999506819",
+    "project": "CIRIN",
+    "missing_fields": [
+      "contact_name",
+      "contact_email"
+    ],
+    "known_contact_name": null,
+    "known_contact_email": null
+  },
+  {
+    "id": "NANOBIOCLEAN_NOVA_INNOVATION_SCHOOL",
+    "entity_name": "NOVA INNOVATION SCHOOL",
+    "short_name": null,
+    "country": null,
+    "pic_number": null,
+    "project": "NanoBioClean",
+    "missing_fields": [
+      "contact_name",
+      "contact_email"
+    ],
+    "known_contact_name": null,
+    "known_contact_email": null
+  },
+  {
+    "id": "NANOBIOCLEAN_PFASUIKI_GMBH",
+    "entity_name": "PFASuiki GmbH",
+    "short_name": null,
+    "country": null,
+    "pic_number": null,
+    "project": "NanoBioClean",
+    "missing_fields": [
+      "contact_name",
+      "contact_email"
+    ],
+    "known_contact_name": null,
+    "known_contact_email": null
+  },
+  {
+    "id": "NANOBIOCLEAN_VENTILAQUA_S_A",
+    "entity_name": "VENTILÁQUA, S.A",
+    "short_name": null,
+    "country": null,
+    "pic_number": null,
+    "project": "NanoBioClean",
+    "missing_fields": [
+      "contact_name",
+      "contact_email"
+    ],
+    "known_contact_name": null,
+    "known_contact_email": null
+  },
+  {
+    "id": "NANOBIOCLEAN_WINGS_ICT_SOLUTIONS",
+    "entity_name": "WINGS ICT SOLUTIONS",
+    "short_name": null,
+    "country": null,
+    "pic_number": null,
+    "project": "NanoBioClean",
+    "missing_fields": [
+      "contact_name",
+      "contact_email"
+    ],
+    "known_contact_name": null,
+    "known_contact_email": null
+  },
+  {
+    "id": "NANOBIOCLEAN_ZENTRIX_LAB",
+    "entity_name": "ZENTRIX LAB",
+    "short_name": null,
+    "country": null,
+    "pic_number": null,
+    "project": "NanoBioClean",
+    "missing_fields": [
+      "contact_name",
+      "contact_email"
+    ],
+    "known_contact_name": null,
+    "known_contact_email": null
+  }
+]

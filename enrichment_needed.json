@@ -1,0 +1,72 @@
+[
+  {
+    "entity_name": "NOVA INNOVATION SCHOOL",
+    "short_name": null,
+    "country": null,
+    "pic_number": null,
+    "known_contact_name": null,
+    "known_contact_email": null,
+    "project": null,
+    "source_sheet": "NanoBioClean",
+    "missing_fields": [
+      "contact_name",
+      "contact_email"
+    ]
+  },
+  {
+    "entity_name": "PFASuiki GmbH",
+    "short_name": null,
+    "country": null,
+    "pic_number": null,
+    "known_contact_name": null,
+    "known_contact_email": null,
+    "project": null,
+    "source_sheet": "NanoBioClean",
+    "missing_fields": [
+      "contact_name",
+      "contact_email"
+    ]
+  },
+  {
+    "entity_name": "VENTILÁQUA, S.A",
+    "short_name": null,
+    "country": null,
+    "pic_number": null,
+    "known_contact_name": null,
+    "known_contact_email": null,
+    "project": null,
+    "source_sheet": "NanoBioClean",
+    "missing_fields": [
+      "contact_name",
+      "contact_email"
+    ]
+  },
+  {
+    "entity_name": "WINGS ICT SOLUTIONS",
+    "short_name": null,
+    "country": null,
+    "pic_number": null,
+    "known_contact_name": null,
+    "known_contact_email": null,
+    "project": null,
+    "source_sheet": "NanoBioClean",
+    "missing_fields": [
+      "contact_name",
+      "contact_email"
+    ]
+  },
+  {
+    "entity_name": "ZENTRIX LAB",
+    "short_name": null,
+    "country": null,
+    "pic_number": null,
+    "known_contact_name": null,
+    "known_contact_email": null,
+    "project": null,
+    "source_sheet": "NanoBioClean",
+    "missing_fields": [
+      "contact_name",
+      "contact_email"
+    ]
+  }
+]
